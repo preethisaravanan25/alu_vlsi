@@ -1,0 +1,78 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Jun 24 15:40:50 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+ecoAddRepeater -cell BUFX2 -net n_167 -name FE_ECOC0_n_167
+encMessage warning 0
+encMessage debug 0
+is_common_ui_mode
+restoreDesign /home/vlsi21/day_20/alu/Physical_design/alu_seq_last.enc.dat alu_seq
+setDrawView fplan
+encMessage warning 1
+encMessage debug 0
+setDrawView place
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postRoute -hold -pathReports -slackReports -numPaths 50 -prefix alu_seq_postRoute -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix alu_seq_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix alu_seq_postCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix alu_seq_postCTS -outDir timingReports
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -postCTS
+optDesign -postCTS -hold
+setOptMode -fixCap true -fixTran true -fixFanoutLoad false
+optDesign -postCTS -hold
+ecoAddRepeater -cell BUFX2 -net n_167 -name FE_ECOC0_n_167
+ecoAddRepeater -cell BUFX2 -net n_12 -name FE_ECOC1_n_12
+ecoAddRepeater -cell BUFX2 -net n_18 -name FE_ECOC2_n_18
+ecoAddRepeater -cell BUFX2 -net n_163 -name FE_ECOC3_n_163
+ecoAddRepeater -cell BUFX2 -net n_86 -name FE_ECOC4_n_86
+ecoAddRepeater -cell BUFX2 -net n_86 -name FE_ECOC5_n_86
+ecoAddRepeater -cell BUFX2 -net n_86 -name FE_ECOC6_n_86
+ecoAddRepeater -cell BUFX2 -net n_10 -name FE_ECOC7_n_10
+ecoAddRepeater -cell BUFX2 -net n_10 -name FE_ECOC8_n_10
+ecoAddRepeater -cell BUFX2 -net n_154 -name FE_ECOC9_n_154
+ecoAddRepeater -cell {BUFX2 BUFX3} -net FE_RN_3_0 -name FE_ECOC10_FE_RN_3_0
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -postCTS -hold -pathReports -slackReports -numPaths 50 -prefix alu_seq_postCTS -outDir timingReports
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+zoomBox -27.47500 -0.68750 73.55600 48.66200
+getAnalysisMode -checkType -quiet
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+all_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+get_analysis_view $view -delay_corner
+get_delay_corner $dc -rc_corner
+all_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+get_analysis_view $view -delay_corner
+get_delay_corner $dc -rc_corner
+zoomBox -19.64400 1.38900 66.23250 43.33600
+zoomBox -7.32950 4.65400 54.71650 34.96100
+zoomBox -60.27900 -9.38500 104.23300 70.97250

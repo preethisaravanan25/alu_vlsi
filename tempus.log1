@@ -1,0 +1,40 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.13-s084_1, built Fri Nov 22 17:27:06 PST 2024
+Options:	
+Date:		Wed Jun 24 15:44:53 2026
+Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+
+License:
+		[15:44:53.094129] Configured Lic search path (23.02-s006): 5280@cadence
+
+		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-8053):	Could not open shared library libtempusoax22.so : liboaPrivateCDS.so: cannot open shared object file: No such file or directory.
+**ERROR: (IMPOAX-8053):	Could not open shared library libcdsSkillPcell.so : /home/install/SSV231/tools.lnx86/ssv/bin/64bit/../../../lib/64bit/libcdsSkillPcell.so: undefined symbol: _ZTIN12OpenAccess_413oaFSComponentE.
+**ERROR: (IMPOAX-8033):	OpenAccess features will be disabled in this session.
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+environment variable TMPDIR is '/tmp/innovus_temp_3686684_cadence_vlsi21_uy9mA7/ssv_tmpdir_3725254_b78fba40-7118-4e9b-8ba3-2c0331f76dc5_W3ZUoE'.
+<CMD> ::stop_gui -keepDgui
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+
+--------------------------------------------------------------------------------
+Exiting Tempus Timing Solution on Wed Jun 24 15:45:17 2026
+  Total CPU time:     0:00:16
+  Total real time:    0:00:26
+  Peak memory (main): 1708.34MB
+
+
+*** Memory Usage v#3 (Current mem = 2324.238M, initial mem = 953.133M) ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPOAX-8033          1  OpenAccess features will be disabled in ...
+ERROR     IMPOAX-8053          2  Could not open shared library %s : %s.   
+*** Message Summary: 0 warning(s), 3 error(s)
+
+--- Ending "Tempus Timing Solution" (totcpu=0:00:16.3, real=0:00:24.0, mem=2324.2M) ---

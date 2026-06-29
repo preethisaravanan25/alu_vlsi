@@ -1,0 +1,902 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.13-s084_1, built Fri Nov 22 17:27:06 PST 2024
+Options:	
+Date:		Wed Jun 24 15:45:35 2026
+Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+
+License:
+		[15:45:35.094137] Configured Lic search path (23.02-s006): 5280@cadence
+
+		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**ERROR: (IMPOAX-8053):	Could not open shared library libtempusoax22.so : liboaPrivateCDS.so: cannot open shared object file: No such file or directory.
+**ERROR: (IMPOAX-8053):	Could not open shared library libcdsSkillPcell.so : /home/install/SSV231/tools.lnx86/ssv/bin/64bit/../../../lib/64bit/libcdsSkillPcell.so: undefined symbol: _ZTIN12OpenAccess_413oaFSComponentE.
+**ERROR: (IMPOAX-8033):	OpenAccess features will be disabled in this session.
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+environment variable TMPDIR is '/tmp/innovus_temp_3686684_cadence_vlsi21_uy9mA7/ssv_tmpdir_3730559_a1aeaec4-6246-4c70-853e-c3b0e5b0cf59_J5CgKf'.
+<CMD> ::stop_gui -keepDgui
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+<CMD> read_design -physical_data alu_seq.enc.dat/ alu_seq
+# Tempus Timing Solution 23.13-s084_1
+# read_design
+#  -physical_data 1
+#  dir alu_seq.enc.dat/ alu_seq
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'alu_seq' saved by 'Innovus' '21.15-s110_1' on 'Fri Jun 19 10:18:08 2026'.
+**ERROR: (IMPOAX-820):	The OpenAccess (OA) features are disabled in the current session of Tempus Timing Solution because the oax shared library could not be loaded properly. This could be because your installation was not properly configured. To enable OA features, exit the current session and re-launch Tempus Timing Solution either after fixing your installation by running the Configure Installation phase, or after setting the OA_HOME variable to point to a proper OA installation. Check the "OpenAccess Installation and Configuration Guide" manual for more information.
+
+**ERROR: (IMPOAX-850):	oaxCreateCdsLibArray command cannot be run as OpenAccess features are disabled in this session.
+#% Begin Load MMMC data ... (date=06/24 15:47:03, mem=1718.9M)
+**WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=06/24 15:47:03, total cpu=0:00:00.0, real=0:00:00.0, peak res=1720.0M, current mem=1720.0M)
+rc_corner
+
+Loading LEF file /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/libs/lef/gsclib090_translated.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+Set DBUPerIGU to M2 pitch 580.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/viewDefinition.tcl
+Reading slow timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+Read 479 cells in library 'slow' 
+Reading fast timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+Read 479 cells in library 'fast' 
+*** End library_loading (cpu=0.02min, real=0.02min, mem=74.0M, fe_cpu=0.35min, fe_real=1.48min, fe_mem=2526.2M) ***
+#% Begin Load netlist data ... (date=06/24 15:47:04, mem=1786.9M)
+*** Begin netlist parsing (mem=2526.2M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Reading verilogBinary netlist '/home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/alu_seq.v.bin'
+
+*** Memory Usage v#3 (Current mem = 2793.219M, initial mem = 953.133M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=2793.2M) ***
+#% End Load netlist data ... (date=06/24 15:47:05, total cpu=0:00:00.5, real=0:00:01.0, peak res=1904.1M, current mem=1896.1M)
+Top level cell is alu_seq.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Building hierarchical netlist for Cell alu_seq ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 967 modules.
+** info: there are 231 stdCell insts.
+** info: there are 231 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#3 (Current mem = 3190.266M, initial mem = 953.133M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Loading preference file /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Solution.
+**WARN: (UI-156):	preference name 'OnlyBundleNetFlight' is not supported in Tempus Timing Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Solution. To avoid this message, remove this option from your scripts.
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+#WARNING (NRIF-90) Option setNanoRouteMode -route_bottom_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+#WARNING (NRIF-91) Option setNanoRouteMode -route_top_routing_layer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+addRing command will ignore shorts while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will not extend to closest target.
+When breaking rings, the power planner will consider the existence of blocks.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+Stripes will not be created over regions without power planning wires.
+Offset for stripe breaking is set to 0.
+Stripes will stop at the boundary of the specified area.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Change floorplan default-technical-site to 'gsclib090site'.
+/home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/mmmc/modes/sdc/sdc.sdc
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/alu_seq.fp.gz (mem = 3434.5M).
+#% Begin Load floorplan data ... (date=06/24 15:47:06, mem=2469.3M)
+*info: reset 252 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 111360 105560)
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+ ... processed partition successfully.
+Reading binary special route file /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/alu_seq.fp.spr.gz (Created by Innovus v21.15-s110_1 on Fri Jun 19 10:18:06 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+12 swires and 38 svias were compressed
+12 swires and 14 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2471.4M, current mem=2471.4M)
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+#% End Load floorplan data ... (date=06/24 15:47:06, total cpu=0:00:00.1, real=0:00:00.0, peak res=2484.4M, current mem=2484.4M)
+#% Begin Load SymbolTable ... (date=06/24 15:47:06, mem=2484.4M)
+#% End Load SymbolTable ... (date=06/24 15:47:06, total cpu=0:00:00.0, real=0:00:00.0, peak res=2484.4M, current mem=2484.4M)
+Loading place ...
+#% Begin Load placement data ... (date=06/24 15:47:06, mem=2484.4M)
+Reading placement file - /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/alu_seq.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Fri Jun 19 10:18:07 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=3451.5M) ***
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Total net length = 2.906e+03 (1.593e+03 1.313e+03) (ext = 6.627e+02)
+#% End Load placement data ... (date=06/24 15:47:06, total cpu=0:00:00.0, real=0:00:00.0, peak res=2485.9M, current mem=2485.8M)
+Reading PG file /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/alu_seq.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Fri Jun 19 10:18:06 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=3467.5M) ***
+#% Begin Load routing data ... (date=06/24 15:47:06, mem=2486.3M)
+Reading routing file - /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/alu_seq.route.gz.
+Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Fri Jun 19 10:18:07 2026 Format: 20.1) ...
+*** Total 252 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=3467.5M) ***
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+#% End Load routing data ... (date=06/24 15:47:06, total cpu=0:00:00.0, real=0:00:01.0, peak res=2488.0M, current mem=2487.0M)
+Reading property file /home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/alu_seq.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=3470.5M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started for TopCell alu_seq 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: worst_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+ 
+ Analysis View: best_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+max_delay min_delay
+#% Begin Load power constraints ... (date=06/24 15:47:07, mem=2491.2M)
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=06/24 15:47:07, total cpu=0:00:00.0, real=0:00:00.0, peak res=2498.0M, current mem=2497.3M)
+**WARN: (TCLCMD-1263):	The -frame parameter is obsolete and will be removed from the software in a future release. To ensure compatibility with future releases, remove this parameter from your scripts.
+max_delay min_delay
+#% Begin load AAE data ... (date=06/24 15:47:07, mem=2506.5M)
+AAE DB initialization (MEM=2512.648438 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=06/24 15:47:08, total cpu=0:00:00.5, real=0:00:01.0, peak res=2513.1M, current mem=2513.1M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 8 sinks and 0 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/sdc was created. It contains 8 sinks and 1 sources.
+Restoring CCOpt config done.
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version (null). They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:05.9, real=0:00:06.0, peak res=2537.0M, current mem=2367.0M)
+Loading  (alu_seq)
+Traverse HInst (alu_seq)
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> read_spef alu_seq.spef
+Used active corner rc_corner for reading SPEF file as option '-rc_corner <cornerName>' is not specified in MMMC mode.
+
+SPEF files for RC Corner rc_corner:
+Top-level spef file 'alu_seq.spef'.
+Start spef parsing (MEM=4874.37).
+SPEF file alu_seq.spef.
+Number of Resistors     : 3521
+Number of Ground Caps   : 2726
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=4835.37 CPU=0:00:00.0 REAL=0:00:00.0).
+<CMD> all_setup_analysis_views
+<CMD> read_sdf alu_seq.sdf
+**WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+<CMD> get_eco_opt_mode -optimization_failure_tracking_file -quiet
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2685.36)
+/home/vlsi21/day_20/alu/Physical_design/alu_seq.enc.dat/mmmc/modes/sdc/sdc.sdc
+End delay calculation. (MEM=2787.54 CPU=0:00:00.1 REAL=0:00:00.0)
+Begin loading slews from CTE ...
+Loading slews from CTE completed...
+End delay calculation (fullDC). (MEM=2781.32 CPU=0:00:00.2 REAL=0:00:00.0)
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_167
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_167. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC0_n_167 (BUFX2) to drive load g35729__5122_dup/A FE_RC_13_0/B FE_RC_3_0/B g35729__5122/A g35779__1666/B0 g35784/A 
+Estimated cell power/ground rail width = 0.326 um
+*** Starting refinePlace (0:00:30.6 mem=6643.6M) ***
+Total net bbox length = 2.907e+03 (1.594e+03 1.313e+03) (ext = 2.383e+02)
+Move report: Detail placement moves 17 insts, mean move: 9.26 um, max move: 42.63 um 
+	Max move on inst (FE_OFC8_b_1): (46.11, 15.95) --> (26.97, 39.44)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6627.6MB
+Summary Report:
+Instances move: 17 (out of 232 movable)
+Instances flipped: 1
+Mean displacement: 9.26 um
+Max displacement: 42.63 um (Instance: FE_OFC8_b_1) (46.11, 15.95) -> (26.97, 39.44)
+	Length: 3 sites, height: 1 rows, site name: gsclib090site, cell type: CLKINVX1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.054e+03 (1.658e+03 1.396e+03) (ext = 2.397e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6627.6MB
+*** Finished refinePlace (0:00:30.6 mem=6627.6M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_12
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC1_n_12 (BUFX2) to drive load FE_RC_63_0/B g35822__6417/A g35844__3680/A 
+*** Starting refinePlace (0:00:31.6 mem=6670.7M) ***
+Total net bbox length = 3.058e+03 (1.660e+03 1.399e+03) (ext = 2.397e+02)
+Move report: Detail placement moves 10 insts, mean move: 15.69 um, max move: 36.25 um 
+	Max move on inst (g35896): (46.11, 36.83) --> (35.96, 10.73)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6654.7MB
+Summary Report:
+Instances move: 10 (out of 233 movable)
+Instances flipped: 0
+Mean displacement: 15.69 um
+Max displacement: 36.25 um (Instance: g35896) (46.11, 36.83) -> (35.96, 10.73)
+	Length: 3 sites, height: 1 rows, site name: gsclib090site, cell type: INVXL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.258e+03 (1.775e+03 1.483e+03) (ext = 2.388e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6654.7MB
+*** Finished refinePlace (0:00:31.6 mem=6654.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_18
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC2_n_18 (BUFX2) to drive load g35830__6417/A g35836__8428/A 
+*** Starting refinePlace (0:00:32.5 mem=6670.7M) ***
+Total net bbox length = 3.260e+03 (1.776e+03 1.483e+03) (ext = 2.388e+02)
+Move report: Detail placement moves 15 insts, mean move: 11.04 um, max move: 50.46 um 
+	Max move on inst (g35860__1617): (45.82, 26.39) --> (11.02, 42.05)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6654.7MB
+Summary Report:
+Instances move: 15 (out of 234 movable)
+Instances flipped: 1
+Mean displacement: 11.04 um
+Max displacement: 50.46 um (Instance: g35860__1617) (45.82, 26.39) -> (11.02, 42.05)
+	Length: 4 sites, height: 1 rows, site name: gsclib090site, cell type: NOR2XL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.372e+03 (1.876e+03 1.496e+03) (ext = 2.473e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6654.7MB
+*** Finished refinePlace (0:00:32.5 mem=6654.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_163
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC3_n_163 (BUFX2) to drive load g35733__1705/A1 g35738__7098/B 
+*** Starting refinePlace (0:00:33.2 mem=6670.7M) ***
+Total net bbox length = 3.377e+03 (1.877e+03 1.500e+03) (ext = 2.473e+02)
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_OFC2_n_95' (Cell INVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_49_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35871' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35845' (Cell INVXL).
+**ERROR: (IMPSP-2021):	Could not legalize <4> instances in the design. Check warning message IMPSP-270, IMPSP-452, IMPSP-2024, IMPSP-2039, IMPSP-2040, IMPSP-2042, or IMPSP-2020 in the log file for more details.Move report: Detail placement moves 21 insts, mean move: 14.49 um, max move: 44.95 um 
+	Max move on inst (FE_RC_45_0): (45.82, 26.39) --> (11.31, 36.83)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6654.7MB
+Summary Report:
+Instances move: 21 (out of 235 movable)
+Instances flipped: 0
+Mean displacement: 14.49 um
+Max displacement: 44.95 um (Instance: FE_RC_45_0) (45.82, 26.39) -> (11.31, 36.83)
+	Length: 4 sites, height: 1 rows, site name: gsclib090site, cell type: NAND2XL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.618e+03 (1.977e+03 1.642e+03) (ext = 2.462e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6654.7MB
+*** Finished refinePlace (0:00:33.3 mem=6654.7M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_86
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_86. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC4_n_86 (BUFX2) to drive load FE_RC_5_0/A1 g35802__6783/A1 g35803__3680/A1 g35808__4733/B 
+*** Starting refinePlace (0:00:34.1 mem=6689.8M) ***
+Total net bbox length = 3.621e+03 (1.977e+03 1.644e+03) (ext = 2.462e+02)
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_49_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_10_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35871' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35845' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35872' (Cell INVXL).
+**ERROR: (IMPSP-2021):	Could not legalize <5> instances in the design. Check warning message IMPSP-270, IMPSP-452, IMPSP-2024, IMPSP-2039, IMPSP-2040, IMPSP-2042, or IMPSP-2020 in the log file for more details.Move report: Detail placement moves 18 insts, mean move: 8.60 um, max move: 45.53 um 
+	Max move on inst (FE_RC_46_0): (45.53, 34.22) --> (10.44, 23.78)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:01.0 MEM: 6673.8MB
+Summary Report:
+Instances move: 18 (out of 236 movable)
+Instances flipped: 0
+Mean displacement: 8.60 um
+Max displacement: 45.53 um (Instance: FE_RC_46_0) (45.53, 34.22) -> (10.44, 23.78)
+	Length: 4 sites, height: 1 rows, site name: gsclib090site, cell type: NAND2XL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.760e+03 (2.101e+03 1.659e+03) (ext = 2.437e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:01.0 MEM: 6673.8MB
+*** Finished refinePlace (0:00:34.1 mem=6673.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net {con[0]}
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC5_con_0 (BUFX2) to drive load FE_RC_63_0/A g35817__2802/B g35850__1666/A g35814__5477/A g35818__7098/C g2/AN 
+*** Starting refinePlace (0:00:35.4 mem=6689.8M) ***
+Total net bbox length = 3.763e+03 (2.102e+03 1.661e+03) (ext = 2.460e+02)
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_52_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_49_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_10_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35871' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35845' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35872' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35890' (Cell INVXL).
+**ERROR: (IMPSP-2021):	Could not legalize <7> instances in the design. Check warning message IMPSP-270, IMPSP-452, IMPSP-2024, IMPSP-2039, IMPSP-2040, IMPSP-2042, or IMPSP-2020 in the log file for more details.Move report: Detail placement moves 14 insts, mean move: 9.84 um, max move: 59.45 um 
+	Max move on inst (g35852__6783): (45.82, 18.56) --> (9.86, 42.05)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6673.8MB
+Summary Report:
+Instances move: 14 (out of 237 movable)
+Instances flipped: 0
+Mean displacement: 9.84 um
+Max displacement: 59.45 um (Instance: g35852__6783) (45.82, 18.56) -> (9.86, 42.05)
+	Length: 4 sites, height: 1 rows, site name: gsclib090site, cell type: NOR2XL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.766e+03 (2.125e+03 1.641e+03) (ext = 2.463e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6673.8MB
+*** Finished refinePlace (0:00:35.5 mem=6673.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_10
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC6_n_10 (BUFX2) to drive load FE_OFC5_n_10/A g35833__5122/B g35840__1705/A 
+*** Starting refinePlace (0:00:36.3 mem=6689.8M) ***
+Total net bbox length = 3.768e+03 (2.127e+03 1.641e+03) (ext = 2.463e+02)
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35876__5122' (Cell NOR2XL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_52_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_49_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_10_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35871' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_OFC8_b_1' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35845' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35872' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35890' (Cell INVXL).
+**ERROR: (IMPSP-2021):	Could not legalize <9> instances in the design. Check warning message IMPSP-270, IMPSP-452, IMPSP-2024, IMPSP-2039, IMPSP-2040, IMPSP-2042, or IMPSP-2020 in the log file for more details.Move report: Detail placement moves 15 insts, mean move: 10.79 um, max move: 48.43 um 
+	Max move on inst (FE_RC_55_0): (44.08, 29.00) --> (8.70, 42.05)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6673.8MB
+Summary Report:
+Instances move: 15 (out of 238 movable)
+Instances flipped: 1
+Mean displacement: 10.79 um
+Max displacement: 48.43 um (Instance: FE_RC_55_0) (44.08, 29) -> (8.7, 42.05)
+	Length: 4 sites, height: 1 rows, site name: gsclib090site, cell type: NAND2XL
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 3.953e+03 (2.271e+03 1.682e+03) (ext = 2.452e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6673.8MB
+*** Finished refinePlace (0:00:36.4 mem=6673.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net n_10
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC7_n_10 (BUFX2) to drive load FE_ECOC6_n_10/A 
+*** Starting refinePlace (0:00:36.4 mem=6689.8M) ***
+Total net bbox length = 3.958e+03 (2.275e+03 1.683e+03) (ext = 2.452e+02)
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35846__9945' (Cell NOR2XL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35876__5122' (Cell NOR2XL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35843__5526' (Cell NOR2XL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_49_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_10_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35871' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_OFC8_b_1' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'FE_RC_38_0' (Cell CLKINVX1).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35845' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35872' (Cell INVXL).
+**WARN: (IMPSP-2020):	Cannot find a legal location for instance 'g35890' (Cell INVXL).
+**ERROR: (IMPSP-2021):	Could not legalize <11> instances in the design. Check warning message IMPSP-270, IMPSP-452, IMPSP-2024, IMPSP-2039, IMPSP-2040, IMPSP-2042, or IMPSP-2020 in the log file for more details.Move report: Detail placement moves 19 insts, mean move: 6.24 um, max move: 26.10 um 
+	Max move on inst (FE_RC_52_0): (46.11, 15.95) --> (46.11, 42.05)
+	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6673.8MB
+Summary Report:
+Instances move: 19 (out of 239 movable)
+Instances flipped: 1
+Mean displacement: 6.24 um
+Max displacement: 26.10 um (Instance: FE_RC_52_0) (46.11, 15.95) -> (46.11, 42.05)
+	Length: 3 sites, height: 1 rows, site name: gsclib090site, cell type: CLKINVX1
+Physical-only instances move: 0 (out of 0 movable physical-only)
+Total net bbox length = 4.127e+03 (2.384e+03 1.743e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6673.8MB
+*** Finished refinePlace (0:00:36.5 mem=6673.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_154
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC8_n_154 (BUFX2) to drive load FE_RC_5_0/B1 g35746__4733/B1 g35802__6783/B1 g35803__3680/B1 
+*** Starting refinePlace (0:00:37.2 mem=6689.8M) ***
+Total net bbox length = 4.130e+03 (2.384e+03 1.746e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (99.3%), stopping detail placement.
+Total net bbox length = 4.130e+03 (2.384e+03 1.746e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:37.2 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net FE_RN_3_0
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC9_FE_RN_3_0 (BUFX2) to drive load FE_RC_7_0/B0 
+*** Starting refinePlace (0:00:38.0 mem=6689.8M) ***
+Total net bbox length = 4.129e+03 (2.383e+03 1.746e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (99.6%), stopping detail placement.
+Total net bbox length = 4.129e+03 (2.383e+03 1.746e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:38.0 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net FE_RN_3_0
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC10_FE_RN_3_0 (BUFX2) to drive load FE_ECOC9_FE_RN_3_0/A 
+*** Starting refinePlace (0:00:38.0 mem=6689.8M) ***
+Total net bbox length = 4.130e+03 (2.384e+03 1.747e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (99.9%), stopping detail placement.
+Total net bbox length = 4.130e+03 (2.384e+03 1.747e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:38.0 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net FE_RN_3_0
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC11_FE_RN_3_0 (BUFX2) to drive load FE_ECOC10_FE_RN_3_0/A 
+*** Starting refinePlace (0:00:38.1 mem=6689.8M) ***
+Total net bbox length = 4.131e+03 (2.384e+03 1.747e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (100.3%), stopping detail placement.
+Total net bbox length = 4.131e+03 (2.384e+03 1.747e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:38.1 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net FE_RN_3_0
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC12_FE_RN_3_0 (BUFX2) to drive load FE_ECOC11_FE_RN_3_0/A 
+*** Starting refinePlace (0:00:38.2 mem=6689.8M) ***
+Total net bbox length = 4.132e+03 (2.385e+03 1.747e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (100.6%), stopping detail placement.
+Total net bbox length = 4.132e+03 (2.385e+03 1.747e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:38.2 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_151
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+**WARN: (IMPOPT-6106):	There is mismatch between RC data and routing for net n_151. Rebuilding the RC network for the net; coupling caps will be grounded.
+Add inst FE_ECOC13_n_151 (BUFX2) to drive load g35736__8246/B0 g35749__6161/B0 g35791__9945/A0 g35798__7098/AN 
+*** Starting refinePlace (0:00:39.0 mem=6689.8M) ***
+Total net bbox length = 4.132e+03 (2.384e+03 1.748e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (100.9%), stopping detail placement.
+Total net bbox length = 4.132e+03 (2.384e+03 1.748e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:39.0 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net n_151
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC14_n_151 (BUFX2) to drive load FE_ECOC13_n_151/A 
+*** Starting refinePlace (0:00:39.1 mem=6689.8M) ***
+Total net bbox length = 4.133e+03 (2.385e+03 1.748e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (101.3%), stopping detail placement.
+Total net bbox length = 4.133e+03 (2.385e+03 1.748e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:39.1 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net n_151
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC15_n_151 (BUFX2) to drive load FE_ECOC14_n_151/A 
+*** Starting refinePlace (0:00:39.1 mem=6689.8M) ***
+Total net bbox length = 4.134e+03 (2.385e+03 1.748e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (101.6%), stopping detail placement.
+Total net bbox length = 4.134e+03 (2.385e+03 1.748e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:01.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:39.2 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> add_repeater -cell BUFX2 -net n_83
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC16_n_83 (BUFX2) to drive load FE_RC_3_0/A g35803__3680/A0 g35847__2883/A g35839__4319/B 
+*** Starting refinePlace (0:00:39.9 mem=6689.8M) ***
+Total net bbox length = 4.138e+03 (2.386e+03 1.752e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (101.9%), stopping detail placement.
+Total net bbox length = 4.138e+03 (2.386e+03 1.752e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:39.9 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> add_repeater -cell BUFX2 -net n_83
+#################################################################################
+# Design Name: alu_seq
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Add inst FE_ECOC17_n_83 (BUFX2) to drive load FE_ECOC16_n_83/A 
+*** Starting refinePlace (0:00:39.9 mem=6689.8M) ***
+Total net bbox length = 4.139e+03 (2.387e+03 1.752e+03) (ext = 2.486e+02)
+**ERROR: (IMPSP-2002):	Density too high (102.2%), stopping detail placement.
+Total net bbox length = 4.139e+03 (2.387e+03 1.752e+03) (ext = 2.486e+02)
+Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 6689.8MB
+*** Finished refinePlace (0:00:39.9 mem=6689.8M) ***
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -output_format binary -max_paths 50000 -max_slack 0.75 -path_exceptions all -early > top.btarpt
+<CMD> load_timing_debug_report -name default_report top.btarpt -max_path_num 10000 -updateCategory 0 -isDrv 0
+Parsing file top.btarpt...
+<CMD> write_eco -format innovus -output hold1.tcl
+
+--------------------------------------------------------------------------------
+Exiting Tempus Timing Solution on Wed Jun 24 15:53:24 2026
+  Total CPU time:     0:00:43
+  Total real time:    0:07:51
+  Peak memory (main): 2987.14MB
+
+
+*** Memory Usage v#3 (Current mem = 6673.785M, initial mem = 953.133M) ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPEXT-7000          1  The option '%s %s' for setExtractRCMode ...
+WARNING   UI-638               1  The %s to the command '%s' %s ignored si...
+WARNING   UI-156              72  preference name '%s' is not supported in...
+WARNING   IMPSYC-3133          2  The unloadTimingCon command is not suppo...
+WARNING   IMPSYC-6134          1  Setting analysis mode to %s does not hav...
+WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+ERROR     IMPSP-2002          10  Density too high (%.1f%%), stopping deta...
+ERROR     IMPSP-2021           5  Could not legalize <%d> instances in the...
+WARNING   IMPSP-2020          36  Cannot find a legal location for instanc...
+WARNING   IMPOPT-6106          3  There is mismatch between RC data and ro...
+ERROR     IMPOAX-820           1  The OpenAccess (OA) features are disable...
+ERROR     IMPOAX-850           1  %s command cannot be run as OpenAccess f...
+ERROR     IMPOAX-8033          1  OpenAccess features will be disabled in ...
+ERROR     IMPOAX-8053          2  Could not open shared library %s : %s.   
+WARNING   NRIF-90              1  Option setNanoRouteMode -route_bottom_ro...
+WARNING   NRIF-91              1  Option setNanoRouteMode -route_top_routi...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   TCLCMD-1234          1  In multi-mode, multi-corner analysis mod...
+WARNING   TCLCMD-1263          1  The -frame parameter is obsolete and wil...
+*** Message Summary: 1086 warning(s), 20 error(s)
+
+--- Ending "Tempus Timing Solution" (totcpu=0:00:42.8, real=0:07:49, mem=6673.8M) ---
